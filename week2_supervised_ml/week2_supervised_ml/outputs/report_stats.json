@@ -1,0 +1,260 @@
+{
+  "pass_mark": 60,
+  "class_counts": {
+    "not_passed": 170,
+    "passed": 322
+  },
+  "feature_names": [
+    "age",
+    "study_hours_per_week",
+    "attendance_percent",
+    "sleep_hours",
+    "previous_score",
+    "internet_access",
+    "parental_education",
+    "extracurricular",
+    "department_Commerce",
+    "department_Computer Science",
+    "department_Electronics",
+    "department_Mechanical",
+    "gender_Male",
+    "gender_Other"
+  ],
+  "n_train": 393,
+  "n_test": 99,
+  "n_features": 14,
+  "best_reg_cv": "Linear Regression",
+  "resid_mean": 1.2028581380164143,
+  "resid_std": 5.411982743685949,
+  "lin_coef": {
+    "previous_score": 6.404,
+    "study_hours_per_week": 4.983,
+    "attendance_percent": 1.311,
+    "sleep_hours": 0.683,
+    "internet_access": 0.483,
+    "extracurricular": 0.433,
+    "department_Electronics": 0.118,
+    "age": 0.006,
+    "parental_education": -0.031,
+    "department_Mechanical": -0.095,
+    "gender_Male": -0.187,
+    "department_Computer Science": -0.197,
+    "gender_Other": -0.21,
+    "department_Commerce": -0.263
+  },
+  "rf_importance_reg": {
+    "previous_score": 0.537,
+    "study_hours_per_week": 0.284,
+    "attendance_percent": 0.063,
+    "sleep_hours": 0.039,
+    "age": 0.025,
+    "parental_education": 0.011,
+    "extracurricular": 0.01,
+    "department_Computer Science": 0.009,
+    "gender_Male": 0.006,
+    "internet_access": 0.004,
+    "department_Commerce": 0.004,
+    "department_Electronics": 0.003,
+    "gender_Other": 0.003,
+    "department_Mechanical": 0.002
+  },
+  "tree_root_feature": "previous_score",
+  "tree_root_threshold": 59.7,
+  "rf_importance_clf": {
+    "previous_score": 0.341,
+    "study_hours_per_week": 0.247,
+    "attendance_percent": 0.119,
+    "sleep_hours": 0.09,
+    "age": 0.057,
+    "parental_education": 0.033,
+    "extracurricular": 0.022,
+    "gender_Male": 0.018,
+    "department_Computer Science": 0.016,
+    "department_Commerce": 0.016,
+    "department_Electronics": 0.012,
+    "internet_access": 0.012,
+    "department_Mechanical": 0.01,
+    "gender_Other": 0.006
+  },
+  "knn_best_k": 22,
+  "knn_cv_at_5": 0.7073677377474846,
+  "knn_cv_at_best": 0.7709509899383317,
+  "gaps_reg": {
+    "Mean baseline (Dummy)": 0.003,
+    "Linear Regression": 0.025,
+    "Decision Tree": 0.293,
+    "Random Forest": 0.294,
+    "KNN (k=5)": 0.192
+  },
+  "gaps_clf": {
+    "Majority baseline (Dummy)": -0.003,
+    "Logistic Regression": 0.08,
+    "Decision Tree": 0.12,
+    "Random Forest": 0.212,
+    "KNN (k=5)": 0.097
+  },
+  "best_reg_test": "Linear Regression",
+  "best_clf_test_tied": [
+    "Logistic Regression",
+    "Decision Tree",
+    "Random Forest"
+  ],
+  "best_clf_test_acc": 0.788,
+  "best_clf_cv": "Logistic Regression",
+  "reg_top2_close": true,
+  "clf_top2_close": true,
+  "most_overfit_reg": "Random Forest",
+  "most_overfit_clf": "Random Forest",
+  "reg_results": [
+    {
+      "Model": "Mean baseline (Dummy)",
+      "MAE": 8.107,
+      "RMSE": 10.4,
+      "R2_test": -0.003,
+      "R2_train": 0.0,
+      "CV_R2_mean": -0.013,
+      "CV_R2_std": 0.009
+    },
+    {
+      "Model": "Linear Regression",
+      "MAE": 4.456,
+      "RMSE": 5.544,
+      "R2_test": 0.715,
+      "R2_train": 0.74,
+      "CV_R2_mean": 0.701,
+      "CV_R2_std": 0.06
+    },
+    {
+      "Model": "Decision Tree",
+      "MAE": 6.072,
+      "RMSE": 7.896,
+      "R2_test": 0.422,
+      "R2_train": 0.715,
+      "CV_R2_mean": 0.491,
+      "CV_R2_std": 0.102
+    },
+    {
+      "Model": "Random Forest",
+      "MAE": 4.866,
+      "RMSE": 6.059,
+      "R2_test": 0.66,
+      "R2_train": 0.954,
+      "CV_R2_mean": 0.654,
+      "CV_R2_std": 0.052
+    },
+    {
+      "Model": "KNN (k=5)",
+      "MAE": 6.335,
+      "RMSE": 8.082,
+      "R2_test": 0.394,
+      "R2_train": 0.586,
+      "CV_R2_mean": 0.332,
+      "CV_R2_std": 0.067
+    }
+  ],
+  "clf_results": [
+    {
+      "Model": "Majority baseline (Dummy)",
+      "Accuracy": 0.657,
+      "Precision": 0.657,
+      "Recall": 1.0,
+      "F1": 0.793,
+      "Acc_train": 0.654,
+      "CV_Acc_mean": 0.654,
+      "CV_Acc_std": 0.005
+    },
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.788,
+      "Precision": 0.824,
+      "Recall": 0.862,
+      "F1": 0.842,
+      "Acc_train": 0.868,
+      "CV_Acc_mean": 0.86,
+      "CV_Acc_std": 0.033
+    },
+    {
+      "Model": "Decision Tree",
+      "Accuracy": 0.788,
+      "Precision": 0.844,
+      "Recall": 0.831,
+      "F1": 0.837,
+      "Acc_train": 0.908,
+      "CV_Acc_mean": 0.832,
+      "CV_Acc_std": 0.031
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.788,
+      "Precision": 0.824,
+      "Recall": 0.862,
+      "F1": 0.842,
+      "Acc_train": 1.0,
+      "CV_Acc_mean": 0.845,
+      "CV_Acc_std": 0.044
+    },
+    {
+      "Model": "KNN (k=5)",
+      "Accuracy": 0.727,
+      "Precision": 0.764,
+      "Recall": 0.846,
+      "F1": 0.803,
+      "Acc_train": 0.824,
+      "CV_Acc_mean": 0.707,
+      "CV_Acc_std": 0.036
+    }
+  ],
+  "confusion_matrices": {
+    "Majority baseline (Dummy)": [
+      [
+        0,
+        34
+      ],
+      [
+        0,
+        65
+      ]
+    ],
+    "Logistic Regression": [
+      [
+        22,
+        12
+      ],
+      [
+        9,
+        56
+      ]
+    ],
+    "Decision Tree": [
+      [
+        24,
+        10
+      ],
+      [
+        11,
+        54
+      ]
+    ],
+    "Random Forest": [
+      [
+        22,
+        12
+      ],
+      [
+        9,
+        56
+      ]
+    ],
+    "KNN (k=5)": [
+      [
+        17,
+        17
+      ],
+      [
+        10,
+        55
+      ]
+    ]
+  },
+  "sklearn_version": "1.9.1"
+}
